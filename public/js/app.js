@@ -4,7 +4,7 @@
    Cada página de /espacio declara su vista con <body data-page="…"> y este
    script se encarga de todo:
 
-     1. Comprobar la sesión de PlacetaID y el estado del programa (16–30 años).
+     1. Comprobar la sesión de PlacetaID y el estado del programa (16–31 años).
      2. Mostrar la puerta correcta si aún no hay suscripción activa
         (identifícate · elige plan · pago en proceso · bloqueado por edad · error).
      3. Pintar el shell (barra lateral + cabecera) y el contenido de la página.
@@ -355,7 +355,7 @@
     ROOT.innerHTML = gate(
       '<span class="gate-ico">' + ico('cake') + '</span>'
       + '<h1>Todavía no es tu momento</h1>'
-      + '<p>Placeta Joven está pensado para jóvenes de 16 a 30 años y tu edad registrada'
+      + '<p>Placeta Joven está pensado para jóvenes de 16 a 31 años y tu edad registrada'
       + (st && st.edad ? ' (' + esc(st.edad) + ')' : '') + ' no cumple el requisito.</p>'
       + '<div class="gate-act">'
       + '<a class="btn btn-ghost" href="../index.html">Volver a la web</a>'
